@@ -1,4 +1,5 @@
-# Compiled objects and executables
+
+# Compiled objects and libraries
 *.o
 *.obj
 *.a
@@ -10,10 +11,17 @@
 *.out
 a.out
 
+# Lesson and environment binaries (extensionless)
+00-Environment/hello_gcc
+00-Environment/hello_clang
+01-Fundamentals/lesson[0-9][0-9]
+11-Final-Projects/**/build/
+
 # Debug symbols and core dumps
 *.dSYM/
 core
 core.*
+vgcore.*
 
 # Build directories
 build/
@@ -35,5 +43,3 @@ Thumbs.db
 *.tmp
 *.log
 
-# Valgrind output
-vgcore.*
